@@ -1,56 +1,40 @@
-# Welcome to your Expo app 👋
+# Road Leads app
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Emergency roadside and home services where the customer names a price and providers make offers.
+Expo SDK 58, one app with a customer side and a provider side.
 
-## Get started
+## Run
 
-1. Install dependencies
+Needs Node 22.13 or newer.
 
-   ```bash
-   npm install
-   ```
+    npm install
+    npx expo start     # scan the QR code with Expo Go
+    npm test           # rules for requests, offers, payment and expiry
 
-2. Start the app
+## Layout
 
-   ```bash
-   npx expo start
-   ```
+- `src/store/engine.ts`: all app rules, plus the simulated providers and customers
+- `src/store/app.tsx`: saves state on the device
+- `src/app/`: screens
+- `src/components/`: design system
 
-In the output, you'll find options to open the app in a
+## What is real and what is a demo
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Works on the device: sign-up steps, requests, offers, acceptance, price changes, chat, notifications inside the app,
+history, receipts, ratings, saved places, earnings, data kept between launches, current location, share trip.
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Simulated, to be connected:
 
-## Get a fresh project
+| Demo now | Needed for real use |
+|---|---|
+| Other providers and customers are simulated; data stays on one phone | Backend and database (for example Supabase or Firebase) |
+| Login code is always 123456 | SMS provider |
+| Drawn map, no live positions | Google Maps key, background location |
+| Notifications only inside the app | Push notifications (development build) |
+| Card payment only marks the job paid | Payment provider and payouts |
+| Verification checks approved by tapping | Document upload and staff review |
+| No photos of the problem or finished job | Camera and file storage |
+| No support inbox or admin panel | Support contact and admin web app |
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Publishing needs Google Play and Apple developer accounts, a privacy policy, terms and an app icon.
+The icon and splash art are a first design, drawn by `scripts/make_icons.py`.
