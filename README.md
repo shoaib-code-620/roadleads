@@ -1,40 +1,11 @@
-# Road Leads app
+# Road Leads
 
-Emergency roadside and home services where the customer names a price and providers make offers.
-Expo SDK 58, one app with a customer side and a provider side.
+Road and home emergencies, inDrive style: the customer names a price, providers send offers, the customer picks one.
 
-## Run
+This is a front-end demo built with Flutter. There is no backend: other providers and customers are simulated on the phone, the map is drawn, and card payment, verification and the sign-in code (123456) are stand-ins.
 
-Needs Node 22.13 or newer.
+- `flutter test` runs the rule tests and a walk through every screen.
+- `flutter build apk` builds for Android.
+- The "Build iOS IPA" workflow makes an unsigned IPA. It must be signed with an Apple ID before an iPhone will install it.
 
-    npm install
-    npx expo start     # scan the QR code with Expo Go
-    npm test           # rules for requests, offers, payment and expiry
-
-## Layout
-
-- `src/store/engine.ts`: all app rules, plus the simulated providers and customers
-- `src/store/app.tsx`: saves state on the device
-- `src/app/`: screens
-- `src/components/`: design system
-
-## What is real and what is a demo
-
-Works on the device: sign-up steps, requests, offers, acceptance, price changes, chat, notifications inside the app,
-history, receipts, ratings, saved places, earnings, data kept between launches, current location, share trip.
-
-Simulated, to be connected:
-
-| Demo now | Needed for real use |
-|---|---|
-| Other providers and customers are simulated; data stays on one phone | Backend and database (for example Supabase or Firebase) |
-| Login code is always 123456 | SMS provider |
-| Drawn map, no live positions | Google Maps key, background location |
-| Notifications only inside the app | Push notifications (development build) |
-| Card payment only marks the job paid | Payment provider and payouts |
-| Verification checks approved by tapping | Document upload and staff review |
-| No photos of the problem or finished job | Camera and file storage |
-| No support inbox or admin panel | Support contact and admin web app |
-
-Publishing needs Google Play and Apple developer accounts, a privacy policy, terms and an app icon.
-The icon and splash art are a first design, drawn by `scripts/make_icons.py`.
+A real launch still needs a server and database, SMS sign-in, live maps, push notifications, a payment provider, and document upload with review.

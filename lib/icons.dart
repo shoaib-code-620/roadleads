@@ -1,0 +1,57 @@
+// Material Community Icons, the same set the first version used.
+import 'package:flutter/widgets.dart';
+
+abstract final class Mdi {
+  static const carTireAlert = IconData(0xf0c4d, fontFamily: 'Mdi');
+  static const carBattery = IconData(0xf010c, fontFamily: 'Mdi');
+  static const towTruck = IconData(0xf083c, fontFamily: 'Mdi');
+  static const gasStation = IconData(0xf0298, fontFamily: 'Mdi');
+  static const carKey = IconData(0xf0b6d, fontFamily: 'Mdi');
+  static const pipeWrench = IconData(0xf1354, fontFamily: 'Mdi');
+  static const lightningBolt = IconData(0xf140b, fontFamily: 'Mdi');
+  static const hammerWrench = IconData(0xf1323, fontFamily: 'Mdi');
+  static const chevronRight = IconData(0xf0142, fontFamily: 'Mdi');
+  static const history = IconData(0xf02da, fontFamily: 'Mdi');
+  static const bellOutline = IconData(0xf009c, fontFamily: 'Mdi');
+  static const bellRing = IconData(0xf009e, fontFamily: 'Mdi');
+  static const mapMarker = IconData(0xf034e, fontFamily: 'Mdi');
+  static const mapMarkerOutline = IconData(0xf07d9, fontFamily: 'Mdi');
+  static const mapMarkerPlusOutline = IconData(0xf12f8, fontFamily: 'Mdi');
+  static const shieldCheckOutline = IconData(0xf0cc8, fontFamily: 'Mdi');
+  static const shieldAlertOutline = IconData(0xf0ecd, fontFamily: 'Mdi');
+  static const lifebuoy = IconData(0xf087e, fontFamily: 'Mdi');
+  static const swapHorizontal = IconData(0xf04e1, fontFamily: 'Mdi');
+  static const logout = IconData(0xf0343, fontFamily: 'Mdi');
+  static const truckFast = IconData(0xf0788, fontFamily: 'Mdi');
+  static const fileQuestionOutline = IconData(0xf1036, fontFamily: 'Mdi');
+  static const clockOutline = IconData(0xf0150, fontFamily: 'Mdi');
+  static const check = IconData(0xf012c, fontFamily: 'Mdi');
+  static const radar = IconData(0xf0437, fontFamily: 'Mdi');
+  static const star = IconData(0xf04ce, fontFamily: 'Mdi');
+  static const starOutline = IconData(0xf04d2, fontFamily: 'Mdi');
+  static const arrowUp = IconData(0xf005d, fontFamily: 'Mdi');
+  static const arrowRight = IconData(0xf0054, fontFamily: 'Mdi');
+  static const arrowLeft = IconData(0xf004d, fontFamily: 'Mdi');
+  static const chatOutline = IconData(0xf0ede, fontFamily: 'Mdi');
+  static const chatRemoveOutline = IconData(0xf1414, fontFamily: 'Mdi');
+  static const shareVariantOutline = IconData(0xf1514, fontFamily: 'Mdi');
+  static const checkBold = IconData(0xf0e1e, fontFamily: 'Mdi');
+  static const closeCircleOutline = IconData(0xf015a, fontFamily: 'Mdi');
+  static const crosshairsGps = IconData(0xf01a4, fontFamily: 'Mdi');
+  static const cash = IconData(0xf0114, fontFamily: 'Mdi');
+  static const creditCardOutline = IconData(0xf019b, fontFamily: 'Mdi');
+  static const navigationVariantOutline = IconData(0xf18f1, fontFamily: 'Mdi');
+  static const accessPoint = IconData(0xf0003, fontFamily: 'Mdi');
+  static const powerSleep = IconData(0xf0904, fontFamily: 'Mdi');
+  static const power = IconData(0xf0425, fontFamily: 'Mdi');
+  static const cashClock = IconData(0xf1a91, fontFamily: 'Mdi');
+  static const trashCanOutline = IconData(0xf0a7a, fontFamily: 'Mdi');
+  static const helpCircleOutline = IconData(0xf0625, fontFamily: 'Mdi');
+  static const fileDocumentOutline = IconData(0xf09ee, fontFamily: 'Mdi');
+  static const checkCircle = IconData(0xf05e0, fontFamily: 'Mdi');
+  static const circleOutline = IconData(0xf0766, fontFamily: 'Mdi');
+  static const carEmergency = IconData(0xf160f, fontFamily: 'Mdi');
+  static const homeVariantOutline = IconData(0xf0ba7, fontFamily: 'Mdi');
+  static const briefcaseOutline = IconData(0xf0814, fontFamily: 'Mdi');
+  static const accountOutline = IconData(0xf0013, fontFamily: 'Mdi');
+}
