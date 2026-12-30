@@ -1,5 +1,6 @@
 # Builds an unsigned IPA on GitHub's Mac. Unsigned means it must be signed with an
 # Apple ID (for example with Sideloadly) before an iPhone will install it.
+# If GitHub has no free Mac, the job is cancelled before any step runs: use "Re-run jobs".
 name: Build iOS IPA
 
 on:
